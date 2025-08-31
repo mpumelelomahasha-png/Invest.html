@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>KuduVest — Invest</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="https://checkout.flutterwave.com/v3.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-auth-compat.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand-placeholder"></div>
+      <nav class="nav"><a class="link" href="/index.html">Home</a> <a class="link" href="/wallet.html">Wallet</a></nav>
+    </header>
+
+    <main class="grid">
+      <section>
+        <div class="card">
+          <h2 class="h1">Invest / Deposit</h2>
+          <p class="lead">Choose an amount to deposit into your KuduVest wallet. Payments use Flutterwave.</p>
+
+          <div class="field">
+            <label class="small">Amount (ZAR)</label>
+            <input id="investAmount" class="input" placeholder="500" type="number" min="1" />
+          </div>
+
+          <div style="margin-top:12px">
+            <button id="start-payment-button" class="btn">Pay with Flutterwave</button>
+          </div>
+
+          <div style="margin-top:12px" class="small alert">Deposits processed via Flutterwave. After payment you will be redirected to a confirmation page. The server will verify payment and credit your wallet.</div>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card">
+          <h4 class="small">Support</h4>
+          <p class="small">Email / Phone: <span class="kv-contact"></span></p>
+          <p class="small">Make sure you are logged in before making a deposit.</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="footer">© KuduVest <span class="kv-year"></span> • <span class="kv-contact"></span></footer>
+  </div>
+
+  <script src="/firebase-config.js"></script>
+  <script src="/app.js"></script>
+</body>
+  </html>
